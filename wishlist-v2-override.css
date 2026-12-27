@@ -110,3 +110,7 @@
   .wishlist-done.go .wd-arc,.wishlist-done.go .wd-tick{transition:none;stroke-dashoffset:0}
   .wishlist-done.go .wishlist-done-line{animation:none}
 }
+
+/* post-signup share buttons sit on the dark panel */
+.wishlist-done .share-row .btn-ghost{color:#ead9ac;border-color:#ead9ac}
+.wishlist-done .share-row .btn-ghost:hover{background:#ead9ac;color:#130d08}
