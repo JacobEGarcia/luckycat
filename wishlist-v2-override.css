@@ -114,3 +114,11 @@
 /* post-signup share buttons sit on the dark panel */
 .wishlist-done .share-row .btn-ghost{color:#ead9ac;border-color:#ead9ac}
 .wishlist-done .share-row .btn-ghost:hover{background:#ead9ac;color:#130d08}
+
+/* genie drawing and calmer link row */
+.product-art-genie img{width:100%;max-width:420px;height:auto;margin:0 auto;display:block}
+.product-art-genie{padding-bottom:18px}
+.hero-actions{margin-top:22px;align-items:center}
+.proof-actions{align-items:center;column-gap:28px;row-gap:18px;flex-wrap:wrap}
+.product-art-genie img{-webkit-mask-image:radial-gradient(ellipse 60% 62% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 60% 62% at 50% 50%,#000 62%,transparent 100%)}
+.product-art-genie .genie-small{position:static;margin:14px 0 0}
